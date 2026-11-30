@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAIKA A Family Restaurant — Fast Food & Family Dining, Katihar | Sonali</title>
+<meta name="description" content="ZAIKA A Family Restaurant, Sonali, Katihar — fast food aur family dining, roz subah 9 baje se raat 10 baje tak. Home delivery ya table order — WhatsApp par order karein.">
+<style>
+:root{--bg:#fdf8f2;--ink:#2d1f14;--muted:#7a6553;--line:#ead9c6;--accent:#b45309;--accent2:#92400e;--headbg:#431407;--headtext:#fef3c7;--radius:10px;--bodyfont:Georgia,'Times New Roman',serif;--displayfont:Georgia,'Times New Roman',serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.topbar{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headtext);display:flex;align-items:center;justify-content:space-between;padding:12px 16px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.brand{font-family:var(--displayfont);font-size:20px;font-weight:800;letter-spacing:.3px}
+.brand small{display:block;font-family:var(--bodyfont);font-size:11px;font-weight:500;opacity:.8;letter-spacing:.5px}
+.topbtns{display:flex;gap:8px;align-items:center}
+.callbtn{background:var(--accent);color:#fff;padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px}
+.cartbtn{position:relative;background:#fff;color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px;cursor:pointer}
+.cartcount{position:absolute;top:-8px;right:-8px;background:#e11d48;color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img.heroimg{width:100%;height:340px;object-fit:cover}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.78));display:flex;flex-direction:column;justify-content:flex-end;padding:22px 18px}
+.hero h1{font-family:var(--displayfont);font-size:32px;line-height:1.15;margin:6px 0}
+.hero p.sub{font-size:15px;opacity:.95;max-width:560px}
+.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 11px;border-radius:20px;font-size:13px;font-weight:600}
+.herobtns{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:var(--radius);font-weight:800;font-size:15px;text-align:center}
+.btn-wa{background:#25D366;color:#fff}
+.btn-call{background:#fff;color:var(--ink)}
+.notice{background:#fff7ed;border-left:5px solid #f59e0b;color:#7c2d12;padding:12px 16px;margin:14px 16px;border-radius:8px;font-size:14px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 120px}
+.sec{margin-top:30px}
+.sec h2{font-family:var(--displayfont);font-size:24px;margin-bottom:4px}
+.sec p.lead{color:var(--muted);font-size:15px;margin-bottom:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1.5px solid var(--line);background:#fff;padding:8px 15px;border-radius:30px;font-size:14px;font-weight:700;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card .imgwrap{position:relative}
+.card img{width:100%;height:170px;object-fit:cover}
+.sampletag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+.card .body{padding:12px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:15px;line-height:1.3}
+.card .spec{font-size:12.5px;color:var(--muted);margin:4px 0 8px}
+.price{font-size:18px;font-weight:800;color:var(--accent2)}
+.price small{display:block;font-size:11px;color:#b45309;font-weight:600}
+.addbtn{margin-top:auto;background:var(--accent);color:#fff;border:0;padding:10px;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
+.addbtn.incart{background:#16a34a}
+.qtyrow{display:none;margin-top:8px;align-items:center;justify-content:space-between}
+.qtyrow.show{display:flex}
+.qtyrow button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-size:18px;font-weight:800;cursor:pointer}
+.qtyrow span{font-weight:800;font-size:16px}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.trust{grid-template-columns:repeat(4,1fr)}}
+.trust .t{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+.trust .t b{display:block;font-size:15px;margin-bottom:4px}
+.trust .t span{font-size:13px;color:var(--muted)}
+.contact{background:var(--headbg);color:var(--headtext);border-radius:var(--radius);padding:20px}
+.contact h2{color:#fff}
+.contact p{margin:6px 0;font-size:15px}
+.contact .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+form.enq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+form.enq label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+form.enq input,form.enq textarea{width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit}
+form.enq button{margin-top:14px;background:#25D366;color:#fff;border:0;padding:13px 22px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
+footer{background:#111827;color:#cbd5e1;text-align:center;padding:22px 16px 130px;font-size:13.5px;line-height:1.7}
+footer b{color:#fff}
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:2px solid var(--accent);box-shadow:0 -4px 18px rgba(0,0,0,.18);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:10px}
+.cartbar.show{display:flex}
+.cartbar .tot{font-weight:800;font-size:17px}
+.cartbar .tot small{display:block;font-size:12px;color:var(--muted);font-weight:600}
+.viewcart{background:var(--accent);color:#fff;border:0;padding:12px 20px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
+.drawer{position:fixed;inset:0;z-index:70;display:none}
+.drawer.show{display:block}
+.drawer .scrim{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.drawer .panel{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:20px 16px 26px}
+.drawer h2{font-size:20px;margin-bottom:4px}
+.citem{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.citem img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+.citem .ci{flex:1}
+.citem .ci b{font-size:14.5px}
+.citem .ci span{display:block;font-size:13px;color:var(--muted)}
+.citem .cq{display:flex;align-items:center;gap:8px}
+.citem .cq button{width:30px;height:30px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-weight:800;cursor:pointer}
+.citem .rm{background:none;border:0;color:#dc2626;font-size:13px;font-weight:700;cursor:pointer}
+.dtotal{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding:14px 0}
+.dnote{font-size:13px;color:var(--muted);margin-bottom:10px}
+.orderbtn{background:#25D366;color:#fff;border:0;width:100%;padding:15px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer}
+.closebtn{background:#f1f5f9;border:0;width:100%;padding:11px;border-radius:10px;font-weight:700;margin-top:8px;cursor:pointer}
+.fab{position:fixed;right:16px;bottom:84px;z-index:65;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.modebtns{display:flex;gap:8px;margin-bottom:12px}
+.modebtn{flex:1;padding:12px;border:2px solid var(--line);background:#fff;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer}
+.modebtn.on{border-color:var(--accent);background:var(--accent);color:#fff}
+.tablegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 12px}
+.tablebtn{padding:10px;border:1.5px solid var(--line);background:#fff;border-radius:8px;font-weight:800;cursor:pointer}
+.tablebtn.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">ZAIKA A Family Restaurant<small>Fast Food & Family Dining, Sonali, Katihar</small></div>
+  <div class="topbtns">
+    <a class="callbtn" href="tel:+917488056324">&#9742; Call</a>
+    <button class="cartbtn" onclick="openDrawer()">&#128722; Cart <span class="cartcount" id="cartCount">0</span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="heroimg" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80" alt="ZAIKA A Family Restaurant">
+  <div class="overlay">
+    <div class="pillrow"><span class="pill">🍽️ Fast Food & Family Dining</span><span class="pill">🕘 9 AM – 10 PM</span><span class="pill">📍 Sonali, Katihar</span></div>
+    <h1>Katihar ka apna family restaurant</h1>
+    <p class="sub">ZAIKA, Sonali — fast food aur family dining, roz subah 9 baje se raat 10 baje tak. Ghar baithe order karein ya table par baith kar khayein.</p>
+    <div class="herobtns">
+      <a class="btn btn-wa" href="https://wa.me/917488056324?text=Namaste!%20Main%20ZAIKA%20Restaurant%20ki%20website%20se%20enquiry%20karna%20chahta%2Fchahti%20hoon.">WhatsApp par Order Karein</a>
+      <a class="btn btn-call" href="tel:+917488056324">&#9742; +91 74880 56324</a>
+    </div>
+  </div>
+</section>
+
+<div class="notice"><b>&#9888;&#65039; Demo website:</b> Is site par dikh rahi product photos <b>SAMPLE</b> hain — asli designs aur sahi rate WhatsApp par confirm karein. Ye demo Web Wala ne ZAIKA A Family Restaurant ke liye banayi hai.</div>
+
+<div class="wrap">
+  <section class="sec">
+    <h2>🍽️ Menu — Order Karein</h2>
+    <p class="lead">Pasand aaya khana cart mein daalein, phir <b>Order on WhatsApp</b> dabayein — <b>Home Delivery</b> ya <b>Table Order</b> chunein. Delivery charge koi nahi, minimum order koi nahi. Har dish ka rate <b>Price on Enquiry</b> hai.</p>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="sec">
+    <h2>⭐ Kyun ZAIKA se khayein?</h2>
+    <p class="lead">Sonali, Katihar mein family dining — fast food aur ghar jaisa khana, roz 9 AM se 10 PM.</p>
+    <div class="trust"><div class="t"><b>🍔 Fast Food</b><span>Burger, pizza, noodles</span></div><div class="t"><b>🍛 Family Dining</b><span>Ghar jaisa khana</span></div><div class="t"><b>🕘 9 AM – 10 PM</b><span>Roz khula</span></div><div class="t"><b>🏠 Home Delivery</b><span>Ghar baithe order</span></div></div>
+  </section>
+
+  <section class="sec">
+    <h2>&#9993;&#65039; Enquiry Bhejein</h2>
+    <p class="lead">Koi sawaal ho ya kisi dish ka rate jaanna ho — naam aur message likhein, WhatsApp par bhej dein.</p>
+    <form class="enq" onsubmit="return sendEnquiry(event)">
+      <label>Aapka Naam</label>
+      <input id="enqName" type="text" placeholder="Apna naam likhein" required>
+      <label>Message</label>
+      <textarea id="enqMsg" rows="3" placeholder="Jaise: Aaj ka special kya hai?" required></textarea>
+      <button type="submit">WhatsApp par Enquiry Bhejein</button>
+    </form>
+  </section>
+
+  <section class="sec contact">
+    <h2>&#128205; Visit Karein / Sampark Karein</h2>
+    <p><b>Address:</b> Sonali, Katihar, Bihar</p>
+    <p><b>Phone / WhatsApp:</b> +91 74880 56324</p>
+    <p><b>Timings:</b> Roz 9 AM – 10 PM</p>
+    <div class="btns">
+      <a class="btn btn-wa" href="https://wa.me/917488056324?text=Namaste!%20Main%20ZAIKA%20Restaurant%20ki%20website%20se%20enquiry%20karna%20chahta%2Fchahti%20hoon.">WhatsApp Karein</a>
+      <a class="btn btn-call" href="tel:+917488056324">Call Karein</a>
+      <a class="btn btn-call" href="https://www.google.com/maps/search/?api=1&query=ZAIKA+A+Family+Restaurant+Sonali+Katihar" target="_blank" rel="noopener">Get Directions &rarr;</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <b>ZAIKA A Family Restaurant</b> — Sonali, Katihar, Bihar<br>
+  Demo website by Web Wala, Gaya<br>
+  Product photos sample hain; asli rate WhatsApp par confirm karein.
+</footer>
+
+<a class="fab" href="https://wa.me/917488056324?text=Namaste!%20Main%20ZAIKA%20Restaurant%20ki%20website%20se%20enquiry%20karna%20chahta%2Fchahti%20hoon." aria-label="WhatsApp">&#9990;</a>
+
+<div class="cartbar" id="cartBar">
+  <div class="tot"><span id="cartBarCount">0 items</span><small>Price on Enquiry</small></div>
+  <button class="viewcart" onclick="openDrawer()">Cart Dekhein &rarr;</button>
+</div>
+
+<div class="drawer" id="drawer">
+  <div class="scrim" onclick="closeDrawer()"></div>
+  <div class="panel">
+    <h2>🛒 Aapka Order</h2>
+    <p class="dnote">Order WhatsApp par jayega — restaurant se rate confirm hoga. Delivery charge koi nahi, minimum order koi nahi.</p>
+    <div id="cartItems"></div>
+    <div class="dtotal"><span id="cartTotalLabel">Items</span><span id="cartTotal">0</span></div>
+    
+    <label style="font-weight:700;font-size:14px">Order kaise chahiye?</label>
+    <div class="modebtns"><button type="button" class="modebtn on" id="modeDelivery" onclick="setMode('delivery')">🏠 Home Delivery</button><button type="button" class="modebtn" id="modeTable" onclick="setMode('table')">🍽️ Table Order</button></div>
+    <div id="deliveryFields"><label style="font-weight:700;font-size:14px">Delivery Address</label>
+    <textarea id="delAddr" rows="2" placeholder="Apna pura address likhein" style="width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px"></textarea></div>
+    <div id="tableFields" style="display:none"><label style="font-weight:700;font-size:14px">Table chunein</label>
+    <div class="tablegrid" id="tableGrid"></div></div>
+
+    <label style="font-weight:700;font-size:14px">Aapka Naam</label>
+    <input id="custName" type="text" placeholder="Apna naam likhein" style="width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px">
+    <button class="orderbtn" onclick="orderWhatsApp()">📱 Order on WhatsApp</button>
+    <button class="closebtn" onclick="closeDrawer()">Aur Products Dekhein</button>
+  </div>
+</div>
+
+<script>
+var WA='917488056324';
+var PRODUCTS=[{"id": 1, "name": "Veg Burger", "cat": "Fast Food", "spec": "Fast food | Veg", "img": "photo-1565299624946-b28f40a0ae38"}, {"id": 2, "name": "Veg Pizza", "cat": "Fast Food", "spec": "Fast food | Veg", "img": "photo-1565299624946-b28f40a0ae38"}, {"id": 3, "name": "Hakka Noodles", "cat": "Fast Food", "spec": "Noodles | Veg", "img": "photo-1504674900247-0877df9cc836"}, {"id": 4, "name": "Veg Fried Rice", "cat": "Fast Food", "spec": "Fried rice | Veg", "img": "photo-1504674900247-0877df9cc836"}, {"id": 5, "name": "Chilli Paneer", "cat": "Fast Food", "spec": "Indo-Chinese | Veg", "img": "photo-1414235077428-338989a2e8c0"}, {"id": 6, "name": "Paneer Butter Masala", "cat": "Main Course", "spec": "Main course | Veg", "img": "photo-1414235077428-338989a2e8c0"}, {"id": 7, "name": "Dal Fry", "cat": "Main Course", "spec": "Main course | Veg", "img": "photo-1555396273-367ea4eb4db5"}, {"id": 8, "name": "Jeera Rice", "cat": "Main Course", "spec": "Rice | Veg", "img": "photo-1555396273-367ea4eb4db5"}, {"id": 9, "name": "Veg Thali", "cat": "Main Course", "spec": "Full thali | Veg", "img": "photo-1517248135467-4c7edcad34c4"}, {"id": 10, "name": "Veg Sandwich", "cat": "Snacks", "spec": "Snacks | Veg", "img": "photo-1504674900247-0877df9cc836"}, {"id": 11, "name": "French Fries", "cat": "Snacks", "spec": "Snacks | Veg", "img": "photo-1565299624946-b28f40a0ae38"}, {"id": 12, "name": "Cold Drink", "cat": "Beverages", "spec": "Chilled drink", "img": "photo-1555396273-367ea4eb4db5"}];
+var cart={};
+var activeCat='All';
+function U(id){return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=800&q=80';}
+function cats(){var s=['All'];PRODUCTS.forEach(function(p){if(s.indexOf(p.cat)<0)s.push(p.cat)});return s;}
+function renderChips(){document.getElementById('chips').innerHTML=cats().map(function(c){return '<button class="chip'+(c===activeCat?' on':'')+'" onclick="setCat(\''+c+'\')">'+c+'</button>'}).join('');}
+function setCat(c){activeCat=c;renderChips();renderGrid();}
+function renderGrid(){
+  var list=PRODUCTS.filter(function(p){return activeCat==='All'||p.cat===activeCat});
+  document.getElementById('grid').innerHTML=list.map(function(p){
+    var q=cart[p.id]||0;
+    return '<div class="card"><div class="imgwrap"><img src="'+U(p.img)+'" alt="'+p.name+'" loading="lazy"><span class="sampletag">Sample photo</span></div><div class="body"><h3>'+p.name+'</h3><div class="spec">'+p.spec+'</div><div class="price">Price on Enquiry<small>Actual rate WhatsApp par confirm karein</small></div>'+(q===0?'<button class="addbtn" onclick="addToCart('+p.id+')">Add to Cart</button>':'<button class="addbtn incart" onclick="openDrawer()">&#10003; Cart mein hai &mdash; Dekhein</button>')+'<div class="qtyrow'+(q>0?' show':'')+'"><button onclick="chgQty('+p.id+',-1)">&minus;</button><span>'+q+' in cart</span><button onclick="chgQty('+p.id+',1)">+</button></div></div></div>';
+  }).join('');
+}
+function addToCart(id){cart[id]=(cart[id]||0)+1;syncCart();}
+function chgQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];syncCart();}
+function cartCount(){var n=0;for(var id in cart){n+=cart[id];}return n;}
+function syncCart(){var n=cartCount();document.getElementById('cartCount').textContent=n;document.getElementById('cartBar').classList.toggle('show',n>0);document.getElementById('cartBarCount').textContent=n+(n===1?' item':' items');document.getElementById('cartTotal').textContent=n;renderGrid();renderDrawer();}
+function renderDrawer(){
+  var el=document.getElementById('cartItems');
+  var ids=Object.keys(cart);
+  if(!ids.length){el.innerHTML='<p style="color:var(--muted);padding:14px 0">Cart abhi khaali hai — upar se products add karein.</p>';}
+  else{el.innerHTML=ids.map(function(id){var p=PRODUCTS.find(function(x){return x.id==id});var q=cart[id];return '<div class="citem"><img src="'+U(p.img)+'" alt="'+p.name+'"><div class="ci"><b>'+p.name+'</b><span>Price on Enquiry</span></div><div class="cq"><button onclick="chgQty('+p.id+',-1)">&minus;</button><b>'+q+'</b><button onclick="chgQty('+p.id+',1)">+</button></div><button class="rm" onclick="chgQty('+p.id+',-999)">Remove</button></div>';}).join('');}
+  document.getElementById('cartTotal').textContent=cartCount();
+}
+function openDrawer(){renderDrawer();document.getElementById('drawer').classList.add('show');}
+function closeDrawer(){document.getElementById('drawer').classList.remove('show');}
+
+var orderMode='delivery';
+var selTable='';
+function setMode(m){
+  orderMode=m;
+  document.getElementById('modeDelivery').classList.toggle('on',m==='delivery');
+  document.getElementById('modeTable').classList.toggle('on',m==='table');
+  document.getElementById('deliveryFields').style.display=(m==='delivery')?'block':'none';
+  document.getElementById('tableFields').style.display=(m==='table')?'block':'none';
+}
+function renderTables(){
+  var html='';
+  for(var i=1;i<=12;i++){html+='<button type="button" class="tablebtn'+(selTable==='T'+i?' on':'')+'" onclick="pickTable(\'T'+i+'\')">T'+i+'</button>';}
+  document.getElementById('tableGrid').innerHTML=html;
+}
+function pickTable(t){selTable=t;renderTables();}
+function modeLines(){
+  if(orderMode==='delivery'){
+    var a=(document.getElementById('delAddr')||{value:''}).value.trim();
+    return ['','Mode: Home Delivery','Address: '+(a||'(address WhatsApp par batayenge)'),'Delivery charge: koi nahi','Minimum order: koi nahi'];
+  }
+  return ['','Mode: Table Order','Table: '+(selTable||'(table WhatsApp par batayenge)'),'Delivery charge: koi nahi — table par serve hoga'];
+}
+renderTables();
+
+function orderWhatsApp(){
+  var n=cartCount();
+  if(!n){alert('Pehle cart mein koi product add karein.');return;}
+  var name=document.getElementById('custName').value.trim()||'Customer';
+  var lines=['Namaste! Main ZAIKA A Family Restaurant ki website se order karna chahta/chahti hoon.','','Order:'];
+  for(var id in cart){var p=PRODUCTS.find(function(x){return x.id==id});lines.push('• '+cart[id]+' x '+p.name+' — Price on Enquiry');}
+  lines.push('','Total items: '+n);
+  lines=lines.concat(modeLines());
+  lines.push('','Naam: '+name);
+  lines.push('Note: Rate Price on Enquiry hai — sahi rate WhatsApp par confirm karein.');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n')),'_blank');
+}
+function sendEnquiry(e){
+  e.preventDefault();
+  var n=document.getElementById('enqName').value.trim();
+  var m=document.getElementById('enqMsg').value.trim();
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Namaste! Main '+n+' hoon. ZAIKA A Family Restaurant se enquiry hai:\n\n'+m),'_blank');
+  return false;
+}
+renderChips();renderGrid();
+</script>
+</body>
+</html>
